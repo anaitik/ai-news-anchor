@@ -1,0 +1,18 @@
+# Core
+streamlit
+python-dotenv
+
+# AWS
+boto3
+
+# LangChain + LangGraph
+langchain
+langchain-aws
+langchain-core
+langgraph
+
+# News fetching
+feedparser
+
+# Utilities
+numpy
